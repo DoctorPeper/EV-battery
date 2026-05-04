@@ -1,6 +1,6 @@
 # Cell Control System
 
-EV 배터리 해체 셀(cell)의 제어 시스템.
+EV 배터리 해체 팩(pack)의 제어 시스템.
 
 > **All Rights Reserved.** 이 저장소의 코드는 저작권자 본인의 소유이며, 별도 허가 없이 사용/수정/배포할 수 없습니다.
 
