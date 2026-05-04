@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+**/*.pyc
+**/*.pyo
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# ROS2 build artifacts
+build/
+install/
+log/
+**/build/
+**/install/
+**/log/
+
+# SQLite database (cycle logs)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment / secrets
+.env
+.env.local
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+*.log
+test_results/
+
+# Node ROS logs
+ros2_*.log

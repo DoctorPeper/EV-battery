@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>api_server</name>
+  <version>0.1.0</version>
+  <description>REST API server + ROS2 bridge</description>
+  <maintainer email="dev@example.com">dev</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>system_schemas</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

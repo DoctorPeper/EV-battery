@@ -1,0 +1,24 @@
+# Build outputs
+build/
+install/
+log/
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+**/*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docs
+*.md
+!README.md

@@ -1,0 +1,24 @@
+services:
+  cellctrl:
+    image: cellctrl/base:latest
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.base
+    container_name: cellctrl
+    hostname: cellctrl
+    ports:
+      - "8080:8080"
+    environment:
+      - ROS_DOMAIN_ID=0
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # ★ Phase 2.3: 영구 데이터 (cycle log DB + 이미지)
+      - ./data:/data
+    # 개발 시 소스 변경 즉시 반영하려면 아래 volume 활성화 후
+    # 컨테이너 안에서 colcon build 다시 실행
+    # volumes:
+    #   - ./src:/ros2_ws/src
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
